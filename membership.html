@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membership Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="header">
+    <h1>Choose Your Plan</h1>
+    <p>Start your fitness journey today 💪</p>
+</div>
+
+<div class="plan-container">
+
+    <div class="card">
+        <h2>Basic</h2>
+        <h3>₹500 / Month</h3>
+        <p>✔ Gym Access</p>
+        <button onclick="selectPlan('Basic')">Select</button>
+    </div>
+
+    <div class="card popular">
+        <span class="tag">Most Popular</span>
+        <h2>Standard</h2>
+        <h3>₹1000 / Month</h3>
+        <p>✔ Gym + Cardio</p>
+        <button onclick="selectPlan('Standard')">Select</button>
+    </div>
+
+    <div class="card">
+        <h2>Premium</h2>
+        <h3>₹1500 / Month</h3>
+        <p>✔ All Facilities</p>
+        <button onclick="selectPlan('Premium')">Select</button>
+    </div>
+
+</div>
+
+<button onclick="back()" class="back">Back</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>

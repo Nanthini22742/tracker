@@ -1,0 +1,221 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+
+body {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b") no-repeat center center/cover;
+    position: relative;
+}
+
+
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+
+.container, .home, .plan-container, .member-container {
+    position: relative;
+    z-index: 2;
+}
+
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+
+.left {
+    width: 50%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+
+
+.right {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+form {
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 15px;
+    width: 320px;
+    color: white;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+}
+
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: none;
+    border-radius: 8px;
+    outline: none;
+}
+
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+/* ================= HOME ================= */
+
+.home {
+    text-align: center;
+    padding-top: 100px;
+    color: white;
+}
+
+.home button {
+    display: block;
+    margin: 20px auto;
+    width: 220px;
+}
+
+/* ================= PLAN ================= */
+
+.header {
+    text-align: center;
+    color: white;
+    padding-top: 40px;
+    position: relative;
+    z-index: 2;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.plan-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+}
+
+.card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+    padding: 25px;
+    width: 220px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    transition: 0.4s;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    color: #00c6ff;
+}
+
+.card p {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.card button {
+    margin-top: 10px;
+}
+
+.card:hover {
+    transform: translateY(-15px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+/* POPULAR PLAN HIGHLIGHT */
+.card.popular {
+    border: 2px solid #ff416c;
+    position: relative;
+}
+
+.tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* ================= MEMBER ================= */
+
+.member-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+}
+
+/* BACK BUTTON */
+.back {
+    display: block;
+    margin: 30px auto;
+    width: 180px;
+    background: crimson;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left, .right {
+        width: 100%;
+    }
+
+    .plan-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
